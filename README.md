@@ -104,9 +104,9 @@
 
 ---
 
-下载测速和流媒体测试
+## 下载测速和流媒体测试
 
-<img src="https://raw.githubusercontent.com/jichangbaike/xxai/refs/heads/main/images/xxai-test-20260122.png" alt="XXAI 测试">
+<img src="https://raw.githubusercontent.com/jichangbaike/xxai/refs/heads/main/images/xxai-test-20260122.png" alt="XXAI 机场测试图">
 
 ## 平台支持与客户端下载指引
 
